@@ -10,8 +10,10 @@ import Blog from './Blog';
 import WhatsAppButton from './WhatsAppButton';
 import Feedbacks from './Feedbacks';
 import Contact from './Contact';
+import Cursor from './Cursor';
 
 export {
+  Cursor,
   Hero,
   Marquee,
   Navbar,

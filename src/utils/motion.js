@@ -1,3 +1,5 @@
+import { EASE } from '../constants/motion'
+
 export const textVariant = (delay) => {
     return {
       hidden: {
@@ -31,7 +33,7 @@ export const textVariant = (delay) => {
           type: type,
           delay: delay,
           duration: duration,
-          ease: "easeOut",
+          ease: EASE,
         },
       },
     };
@@ -50,7 +52,7 @@ export const textVariant = (delay) => {
           type: "tween",
           delay: delay,
           duration: duration,
-          ease: "easeOut",
+          ease: EASE,
         },
       },
     };
@@ -69,7 +71,7 @@ export const textVariant = (delay) => {
           type: type,
           delay: delay,
           duration: duration,
-          ease: "easeOut",
+          ease: EASE,
         },
       },
     };
